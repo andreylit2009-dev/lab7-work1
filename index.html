@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lumina Studio — Фотостудия в Минске</title>
+    <meta name="description" content="Профессиональная фотостудия Lumina Studio в Минске. Аренда залов с естественным светом, портретная, семейная и предметная фотосъемка.">
+    <meta name="keywords" content="фотостудия минск, аренда фотостудии, фотосессия в студии, предметная съемка, портретный фотограф, фотозал с циклорамой">
+    
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="https://googleapis.com">
+    
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" title="На главную">
+                <i class="fas fa-camera-retro"></i>
+            </a>
+
+            <div class="header-center">
+                <p class="studio-tagline">Lumina Studio — пространство идеального кадра</p>
+                <form action="#" method="get" id="searchform" class="search-form">
+                    <input type="text" id="search-input" placeholder="Поиск по залам и услугам...">
+                    <button type="submit" aria-label="Найти">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="header-phone">
+                <a href="tel:+375291234567" class="phone-box">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+375 (29) 123-45-67</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i> Меню
+            </div>
+            <ul class="menu menu-left" id="main-menu">
+                <li><a href="#halls"><i class="fas fa-door-open"></i> Наши залы</a></li>
+                <li><a href="#services"><i class="fas fa-camera"></i> Услуги съемки</a></li>
+                <li><a href="#equipment"><i class="fas fa-lightbulb"></i> Оборудование</a></li>
+            </ul>
+            <ul class="menu menu-right" id="sub-menu">
+                <li><a href="#prices"><i class="fas fa-tags"></i> Прайс-лист</a></li>
+                <li><a href="#booking"><i class="far fa-calendar-check"></i> Бронирование</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container content-grid">
+            
+            <div class="gallery-column" id="halls">
+                <figure class="photo-card">
+                    <img src="okno.jpg" width="600" height="380" alt="Интерьерный зал Лофт с панорамными окнами">
+                    <figcaption>
+                        <i class="fas fa-sun"></i> Зал «Лофт» — 85 м², панорамные окна и естественный свет
+                    </figcaption>
+                </figure>
+
+                <figure class="photo-card">
+                    <img src="colonna.jpg" width="600" height="380" alt="Зал с белой циклорамой и импульсным светом">
+                    <figcaption>
+                        <i class="fas fa-bolt"></i> Зал «Циклорама» — угловая циклорама 5×6 м и свет Profoto
+                    </figcaption>
+                </figure>
+            </div>
+
+            <div class="info-column" id="services">
+                <article class="info-block">
+                    <h2><i class="fas fa-portrait"></i> Портретная и семейная съемка</h2>
+                    <p>Создаем живые и естественные кадры для личного портфолио, семейного архива или социальных сетей. В вашем распоряжении гримерная комната на 4 рабочих места, отпариватель и помощь администратора в настройке световых схем.</p>
+                </article>
+
+                <article class="info-block" id="equipment">
+                    <h2><i class="fas fa-shopping-bag"></i> Контент и предметная фотография</h2>
+                    <p>Съемка каталогов одежды, косметики и аксессуаров для маркетплейсов и брендов. Предоставляем предметные столы, цветные бумажные фоны, насадки для жесткого света и синхронизаторы под любые камеры.</p>
+                </article>
+
+                <article class="info-block" id="prices">
+                    <h2><i class="fas fa-clock"></i> Гибкая аренда залов от 1 часа</h2>
+                    <p>Стоимость аренды любого зала начинается от 65 BYN в час. При бронировании от 3 часов действует скидка 15%, а все базовые источники импульсного и постоянного света уже включены в стоимость аренды.</p>
+                </article>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="cta-banner" id="booking">
+        <div class="container banner-inner">
+            <div class="banner-text">
+                <h3><i class="fas fa-gift"></i> Скидка 20% на первую бронь студии</h3>
+                <p>Оставьте заявку онлайн — администратор подберет свободное время и подготовит оборудование к вашему приходу.</p>
+            </div>
+            <form class="banner-form" id="booking-form">
+                <input type="tel" id="client-phone" placeholder="+375 (__) ___-__-__" required>
+                <button type="submit" class="btn-primary">Забронировать</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span>&copy; 2026 Фотостудия «Lumina Studio». г. Минск, пр-т Независимости, 58</span>
+            </div>
+            <div class="footer-right">
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" title="VK"><i class="fab fa-vk"></i></a>
+                <a href="mailto:info@luminastudio.by" class="footer-mail"><i class="fas fa-envelope"></i> info@luminastudio.by</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
